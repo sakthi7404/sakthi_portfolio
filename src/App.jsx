@@ -150,7 +150,7 @@ function Contact() {
 const Footer = () => { const { person } = use(); return <footer><div className="wrap">
   <div><strong>{person.name}</strong><p>{person.roleBig} {person.roleSmall}</p></div><Socials />
   <a className="btn" href="#home">Back to top</a>{!live && <a className="btn" href="#admin">Admin</a>}
-  <p>© 2026 Sakthi Poornima. Thanks for Exploring My Work!</p>
+  <p>© {new Date().getFullYear()} Sakthi Poornima. Thanks for Exploring My Work!</p>
 </div></footer>; };
 
 export default function App({ content }) {
